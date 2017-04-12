@@ -1,17 +1,17 @@
-Introduction
+## Introduction
 
-System Requirements
+## System Requirements
 
-Technologies
+## Technologies
 
-Architecture
+## Architecture
 
-Design Methodology
+## Design Methodology
 
-Implementation
+## Implementation
 
-Problems Encountered
+## Problems Encountered
 
-Recommendations
+## Recommendations
 
-Conclusions
+## Conclusions
