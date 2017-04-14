@@ -1,8 +1,25 @@
-Before starting to create an Ionic Application the following steps have to be done:
+<b> Before starting to create an Ionic Application the following steps have to be done: </b>
 
- First Install Node.js              
-                 https://nodejs.org/en/
- Once installed inside the Node.js prompt type: 
-                  npm install -g cordova ionic
-              3. Inside the prompt type: Ionic start myapp blank  - This will create a blank app with the folder name "myapp" 
+<b> First Install Node.js  </b>            
+                         
+                         https://nodejs.org/en/
+
+
+
+<b> Once installed inside the Node.js prompt type: </b>
+                  
+                        npm install -g cordova ionic
+              
+
+
+<b> After installing Ionic & Cordova type: </b>
+
+                     cd desktop
+                     Ionic start myapp blank
+
+
+This will create a blank template folder on your desktop called "myapp". You can now begin creating your application, I chose the editor <b> Brackets </b> which can be downloaded from 
+              
+                  http://brackets.io/
+
              
