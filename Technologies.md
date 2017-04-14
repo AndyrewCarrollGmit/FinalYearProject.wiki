@@ -18,7 +18,7 @@
                      Ionic start myapp blank
 
 
-This will create a blank template folder on your desktop called "myapp". You can now begin creating your application, I chose the editor <b> Brackets </b> which can be downloaded from 
+<b> This will create a blank template folder on your desktop called "myapp". You can now begin creating your application, I chose the editor <b> Brackets </b> which can be downloaded from  </b>
               
                   http://brackets.io/
 
