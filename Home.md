@@ -1,7 +1,5 @@
 ## Introduction
 
-## System Requirements
-
 ## Technologies
 
 ## Architecture
