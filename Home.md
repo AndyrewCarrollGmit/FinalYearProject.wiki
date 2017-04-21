@@ -2,7 +2,7 @@
 
 ## Installation
 
-## Architecture
+## Ionic & Angular
 
 ## Design Methodology
 
