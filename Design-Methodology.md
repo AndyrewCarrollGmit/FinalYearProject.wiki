@@ -1,1 +1,2 @@
 <h2> Design </h2>
+<p> My application focuses on using the sms-plugin and the translatr.org api incorporated together to send an sms message in a selected language of the users choice from a pop up menu. The User enters the number of the person they wish to send the message to types the message, and selects the language. From here they can press and send to which the person receives the text message in the translated language.  </p>  
