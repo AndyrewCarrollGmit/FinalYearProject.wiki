@@ -17,9 +17,19 @@
                      cd desktop
                      Ionic start myapp blank
 
-
 <b> This will create a blank template folder on your desktop called "myapp". You can now begin creating your application, I chose the editor <b> Brackets </b> which can be downloaded from  </b>
               
                   http://brackets.io/
 
-             
+<b> After you have started creating your application you can view it by:</b>
+
+                     cd desktop
+                     cd myapp
+                     ionic serve   
+
+<b> To view it on an android phone the following steps should be followed:     
+
+                     cd desktop
+                     cd myapp
+                     ionic build android
+                     ionic run android
