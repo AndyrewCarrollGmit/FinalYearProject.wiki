@@ -1,6 +1,6 @@
 ## Introduction
 
-## Technologies
+## Installation
 
 ## Architecture
 
