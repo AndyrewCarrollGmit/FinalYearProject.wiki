@@ -36,11 +36,10 @@
 
 <h1> Document Navigation </h1>
 
+                [Introduction](https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/Introduction)
                 
-                 ## [Introduction](https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/Introduction)
+                [Installation](https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/Installation)
 
-                 ## [Installation](https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/Installation)
+                [Ionic & Angular](https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/Ionic-&-AngularJs)
 
-                 ## [Ionic & Angular](https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/Ionic-&-AngularJs)
-
-                 ## [Design](https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/Design-Methodology/_edit)
+                [Design](https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/Design-Methodology/_edit)
