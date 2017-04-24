@@ -6,7 +6,7 @@
 
 ## [Design](https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/Design-Methodology/_edit)
 
-## Implementation
+## [Features](https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/Features)
 
 ## Problems Encountered
 
