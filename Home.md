@@ -4,7 +4,7 @@
 
 ## [Ionic & Angular](https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/Ionic-&-AngularJs)
 
-## Design Methodology
+## [Design](https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/Design-Methodology/_edit)
 
 ## Implementation
 
