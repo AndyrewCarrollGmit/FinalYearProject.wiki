@@ -1,4 +1,4 @@
-Lingo is a very simple and user friendly application that uses features such as the sms plugin and translatr.org api to work together to carry out the task at hand. 
+The application Features the use of the cordova sms plugin and the transltr.org API, combined together I designed an application that allowed users to send an SMS message and translate the text into a  language which is selected from a predefined drop-down menu. 
 
 <h3> Application Screenshots </h3>
 
