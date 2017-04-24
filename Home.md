@@ -4,7 +4,7 @@
 
 ## [Ionic & Angular](https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/Ionic-&-AngularJs)
 
-## [Design](https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/Design)
+## [Architecture](https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/Architecture)
 
 ## [Features](https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/Features)
 
