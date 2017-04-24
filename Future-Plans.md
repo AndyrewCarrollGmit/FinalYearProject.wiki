@@ -1,0 +1,3 @@
+<h2>Whats next for Lingo?</h2>
+
+<p>After all the exams have finished and in the near future id hope to first of all get the database working fully. After that Id like to add the functionality that the contact number does not have to be added each type you use the lingo application. I would like to sync it with the contact list in the users phone and to be able to choose a contact from that option instead of physically typing in the number. A step up from that would be that once the user enters the contacts number and selects the language and sends the message, the language selected for that particular contact is stored and does not have to be re-selected each time as the database will know what language is associated with each contact </p>
