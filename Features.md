@@ -2,3 +2,4 @@ Lingo is a very simple and user friendly application that uses features such as 
 
 <h3> Application Screenshots </h3>
 
+![Logo](https://github.com/AndyrewCarrollGmit/FinalYearProject/blob/master/www/img/logo.png)
