@@ -10,6 +10,8 @@
 
 ## [Problems Encountered](https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/Problems-Encountered)
 
-## Future Plans 
+## [Future Plans](https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/Future-Plans)
 
-## Conclusions
+## [Conclusion](https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/Conclusion)
+
+## [References](https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/References)
