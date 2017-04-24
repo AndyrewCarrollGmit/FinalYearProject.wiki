@@ -34,5 +34,3 @@
                      ionic build android
                      ionic run android
 
-<h1> Document Navigation </h1>
-https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/Introduction
