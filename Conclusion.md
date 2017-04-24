@@ -1,2 +1,2 @@
 <h2> Conclusion </h2>
-<p> </p>
+<p> In conclusion I found the project to be interesting and worth while,  even though it might not be a huge application with a large amount of features I still found it difficult and took a while for me to understand a lot of the steps involved. When it comes to programming I would not be very strong at it so for me overall I am happy with what I have achieved and have learned a great deal, and hopefully I can expand on the application and my knowledge of Ionic and AngularJS in the future.   </p>
