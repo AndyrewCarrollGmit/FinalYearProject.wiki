@@ -8,8 +8,8 @@
 
 ## [Features](https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/Features)
 
-## Problems Encountered
+## [Problems Encountered](https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/Problems-Encountered)
 
-## Recommendations
+## Future Plans 
 
 ## Conclusions
