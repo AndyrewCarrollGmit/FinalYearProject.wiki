@@ -6,5 +6,9 @@ A small feature I added is that the message cannot be sent unless a 10 digit num
 <h2> What is an API? </h2>
 <p>An Application Programming Interface, is a way of two software programs being able to communicate with each other. For E.G In my application I send a get request to the url http://www.transltr.org/api/translate it is  done in json and looks for parameters such as text, to, and from. So  in my application I have each parameter set such as <b> sms.number </b> & <b> sms.message </b> and the default language set to English. The sms.number and sms.message are used as ng-model components which bind the values of html controls to application data. </p>
 
-<h2>SMS Plugin</h2>
-<p> </p>
+<h2>What is a plugin?</h2>
+<p> In computing, a plugin  is a software component that adds a specific feature to an existing computer program. When a program supports plugins, it enables customization. Applications support plugins for many of reasons such as: 
+enabling third-party developers to create abilities which extend an application or to reduce the size of an application. </p>
+
+<h2> SQLite </h2>
+<p> SQLite is a relational database management system contained in a C programming library. In contrast to many other database management systems, SQLite is not a client–server database engine. Rather, it is embedded into the end program. The code for SQLite is in the public domain and is  free for use for any purpose, commercial or private. When creating my application I decided to try and work with SQLite as cordova had a plugin for it, I created a database called "my.db" it created a database and table but I ran into a problem when trying to insert value it kept coming back with an empty table, Which admittedly began to frustrate me and I was unable to find a solution so I left the application without a database. </p>
