@@ -33,3 +33,14 @@
                      cd myapp
                      ionic build android
                      ionic run android
+
+<h1> Document Navigation </h1>
+
+                
+                 ## [Introduction](https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/Introduction)
+
+                 ## [Installation](https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/Installation)
+
+                 ## [Ionic & Angular](https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/Ionic-&-AngularJs)
+
+                 ## [Design](https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/Design-Methodology/_edit)
