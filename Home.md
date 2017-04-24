@@ -1,6 +1,6 @@
 ## [Introduction](https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/Introduction)
 
-## Installation
+## [Installation](https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/Installation)
 
 ## Ionic & Angular
 
