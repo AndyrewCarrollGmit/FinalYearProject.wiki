@@ -27,7 +27,19 @@
                      cd myapp
                      ionic serve   
 
-<b> To view it on an android phone the following steps should be followed:     
+<b> To Add platforms to your application: </b>   
+
+                     cd desktop
+                     cd myapp
+                     ionic platform add ios
+                     ionic platform add android
+
+<b> To build and run the application on Android first the android SDK has to be installed from: </b>
+
+                      https://developer.android.com/studio/index.html
+
+
+<b> To view and run it on an android phone the following steps should be followed:  </b>   
 
                      cd desktop
                      cd myapp
