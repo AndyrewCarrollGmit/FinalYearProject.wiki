@@ -6,7 +6,7 @@
 
 ## [Architecture](https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/Architecture)
 
-## [Features](https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/Features)
+## [Features & Imagery Guid](https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/Features)
 
 ## [Problems Encountered](https://github.com/AndyrewCarrollGmit/FinalYearProject/wiki/Problems-Encountered)
 
