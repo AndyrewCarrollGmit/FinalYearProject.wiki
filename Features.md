@@ -3,9 +3,11 @@ The application Features the use of the cordova sms plugin and the transltr.org 
 <h3> Application Screenshots </h3>
 
 <img width="250" src="https://github.com/AndyrewCarrollGmit/FinalYearProject/blob/master/Screenshots/Splash%20(360x640).jpg">                 
+<img width="250" src="https://github.com/AndyrewCarrollGmit/FinalYearProject/blob/master/Screenshots/Mobile%20(360x640).jpg">
+<img width="250" 
+ src="https://github.com/AndyrewCarrollGmit/FinalYearProject/blob/master/Screenshots/Language%20(360x640).jpg">
 
-![Mobile](https://github.com/AndyrewCarrollGmit/FinalYearProject/blob/master/Screenshots/Mobile%20(360x640).jpg)
-![Language](https://github.com/AndyrewCarrollGmit/FinalYearProject/blob/master/Screenshots/Language%20(360x640).jpg)
+![Language]()
 ![Message](https://github.com/AndyrewCarrollGmit/FinalYearProject/blob/master/Screenshots/Message%20(360x640).jpg)
 ![SMS](https://github.com/AndyrewCarrollGmit/FinalYearProject/blob/master/Screenshots/SMS%20(360x640).jpg)
 ![Alert](https://github.com/AndyrewCarrollGmit/FinalYearProject/blob/master/Screenshots/Alert%20(360x640).jpg)
